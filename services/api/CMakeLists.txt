@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(azurescale_api LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+find_package(Threads REQUIRED)
+add_executable(azurescale-api main.cpp)
+target_compile_definitions(azurescale-api PRIVATE BOOST_ERROR_CODE_HEADER_ONLY)
+target_link_libraries(azurescale-api PRIVATE Threads::Threads)
