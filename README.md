@@ -61,4 +61,4 @@ not a full production deployment. AKS may incur costs.
 - `tests`: unit tests
 
 ## Evidence policy
-Only put performance numbers on your CV after running the full system and saving reproducible raw results.
+Report performance numbers only after running the full system and saving reproducible raw results.
